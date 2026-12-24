@@ -9,4 +9,4 @@ const ColourSelector = (props) => {
     </button>
   )
 }
-export default ColourSelector;
+export default ColourSelector ;
