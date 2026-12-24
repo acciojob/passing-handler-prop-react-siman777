@@ -9,8 +9,7 @@ const Selection = (props) => {
     }
   return (
     <div className='box'>
-        <div className="fix-box" onClick={handleClick} style={color}>
-        </div>
+        <div className="fix-box" onClick={handleClick} style={color}></div>
     </div>
   )
 }
